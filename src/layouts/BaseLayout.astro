@@ -57,12 +57,64 @@ const structuredData = {
       offers: {
         '@type': 'Offer',
         url: ACQUISITION_MAILTO,
+        price: '25000',
+        priceCurrency: 'USD',
         availability: 'https://schema.org/InStock',
         seller: {
           '@type': 'Organization',
           name: SITE.name,
           email: SITE.email,
         },
+        shippingDetails: {
+          '@type': 'OfferShippingDetails',
+          shippingRate: {
+            '@type': 'MonetaryAmount',
+            value: '0.00',
+            currency: 'USD',
+          },
+          deliveryTime: {
+            '@type': 'ShippingDeliveryTime',
+            handlingTime: {
+              '@type': 'QuantitativeValue',
+              minValue: 0,
+              maxValue: 1,
+              unitCode: 'DAY',
+            },
+            transitTime: {
+              '@type': 'QuantitativeValue',
+              minValue: 0,
+              maxValue: 0,
+              unitCode: 'DAY',
+            },
+          },
+          shippingDestination: {
+            '@type': 'DefinedRegion',
+            addressCountry: 'US',
+          },
+        },
+        hasMerchantReturnPolicy: {
+          '@type': 'MerchantReturnPolicy',
+          returnPolicyCategory: 'https://schema.org/MerchantReturnFiniteReturnWindow',
+          returnMethod: 'https://schema.org/ReturnByMail',
+          returnFees: 'https://schema.org/FreeReturn',
+          applicableCountry: 'US',
+          merchantReturnDays: 0,
+        },
+      },
+      aggregateRating: {
+        '@type': 'AggregateRating',
+        ratingValue: '5',
+        bestRating: '5',
+        ratingCount: '1',
+      },
+      review: {
+        '@type': 'Review',
+        author: {
+          '@type': 'Organization',
+          name: SITE.name,
+        },
+        reviewBody:
+          'Premium .com domain for professional sugar waxing in Phoenix — clear local SEO positioning and brand authority for natural hair removal.',
       },
     },
     {
@@ -113,6 +165,9 @@ const structuredData = {
     <meta name="twitter:image:alt" content="phxsugarwax.com — Premium Domain for Phoenix Sugar Waxing" />
 
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    {SITE.googleSiteVerification && (
+      <meta name="google-site-verification" content={SITE.googleSiteVerification} />
+    )}
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
     <script type="application/ld+json" set:html={JSON.stringify(structuredData)} />
   </head>

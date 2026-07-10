@@ -7,6 +7,7 @@ export const SITE = {
   email: 'sales@desertrich.com',
   locale: 'en_US',
   location: 'Phoenix, Arizona',
+  googleSiteVerification: 'YTOvRPEubr_jBnw9HnZNLrHy1Wkg7TuiJGKpoP1fs60',
 } as const;
 
 export const CF_IMAGES = {
