@@ -1,14 +1,16 @@
 export const SITE = {
   name: 'phxsugarwax.com',
-  title: 'phxsugarwax.com • Premium Domain for Sale | Phoenix Sugar Waxing',
+  title: 'phxsugarwax.com | Premium Domain for Sale | Phoenix Sugar Waxing',
   description:
-    'Own phxsugarwax.com — the clean, modern domain for professional sugar waxing in Phoenix. Natural, ancient hair removal with modern appeal.',
+    'phxsugarwax.com is a premium .com domain for sale for $25,000. Own the memorable Phoenix sugar waxing domain for a salon, mobile service, or beauty brand.',
   url: 'https://phxsugarwax.com',
   email: 'sales@desertrich.com',
   locale: 'en_US',
   location: 'Phoenix, Arizona',
   googleSiteVerification: 'YTOvRPEubr_jBnw9HnZNLrHy1Wkg7TuiJGKpoP1fs60',
 } as const;
+
+export const DOMAIN_PRICE = 25000;
 
 export const CF_IMAGES = {
   accountHash: '-sPAUAWeA405NiWJ0SNIQA',

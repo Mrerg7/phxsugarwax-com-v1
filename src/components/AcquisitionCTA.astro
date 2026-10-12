@@ -1,5 +1,5 @@
 ---
-import { ACQUISITION_MAILTO, SITE } from '../config/site';
+import { ACQUISITION_MAILTO, SITE, DOMAIN_PRICE } from '../config/site';
 ---
 
 <section id="acquire" class="relative z-10 bg-[#2D2D2D] text-white">
@@ -14,6 +14,21 @@ import { ACQUISITION_MAILTO, SITE } from '../config/site';
       <p class="text-base sm:text-xl text-white/70 mb-8 sm:mb-10">
         phxsugarwax.com is a clean, modern domain with strong local SEO and clear positioning for the growing demand in natural hair removal. It offers excellent brand clarity for serious buyers building a specialized business in the Phoenix market.
       </p>
+
+      <div class="mb-8 grid grid-cols-1 sm:grid-cols-3 gap-3 text-left sm:text-center text-sm">
+        <div class="rounded-2xl border border-white/15 bg-white/5 px-4 py-3">
+          <span class="block text-white/50 text-xs uppercase tracking-wider">Asking price</span>
+          <strong class="text-lg">${DOMAIN_PRICE.toLocaleString('en-US')}</strong>
+        </div>
+        <div class="rounded-2xl border border-white/15 bg-white/5 px-4 py-3">
+          <span class="block text-white/50 text-xs uppercase tracking-wider">Transfer</span>
+          <strong class="text-lg">Secure &amp; simple</strong>
+        </div>
+        <div class="rounded-2xl border border-white/15 bg-white/5 px-4 py-3">
+          <span class="block text-white/50 text-xs uppercase tracking-wider">Response</span>
+          <strong class="text-lg">Within 24 hours</strong>
+        </div>
+      </div>
 
       <div class="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center">
         <a

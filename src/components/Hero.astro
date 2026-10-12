@@ -1,5 +1,5 @@
 ---
-import { ACQUISITION_MAILTO, cfImageUrl, CF_IMAGES } from '../config/site';
+import { ACQUISITION_MAILTO, cfImageUrl, CF_IMAGES, DOMAIN_PRICE } from '../config/site';
 
 const heroImage = cfImageUrl(CF_IMAGES.heroImageId);
 ---
@@ -12,6 +12,7 @@ const heroImage = cfImageUrl(CF_IMAGES.heroImageId);
     class="hero-parallax__bg fixed inset-0 z-0 h-full w-full object-contain md:object-cover object-center pointer-events-none select-none"
     loading="eager"
     fetchpriority="high"
+    decoding="async"
     aria-hidden="true"
   />
 
@@ -53,6 +54,12 @@ const heroImage = cfImageUrl(CF_IMAGES.heroImageId);
       >
         Learn About Sugar Waxing
       </a>
+    </div>
+
+    <div class="mt-6 inline-flex flex-col sm:flex-row items-center gap-2 sm:gap-4 rounded-2xl border border-white/25 bg-black/20 px-5 py-3 text-sm text-white/90 backdrop-blur-sm">
+      <span class="font-semibold">Available for ${DOMAIN_PRICE.toLocaleString('en-US')}</span>
+      <span class="hidden sm:inline text-white/40" aria-hidden="true">|</span>
+      <span>Secure transfer and escrow available</span>
     </div>
 
     <div class="mt-6 sm:mt-8 flex flex-col sm:flex-row flex-wrap items-center justify-center gap-x-6 gap-y-2 text-xs sm:text-sm text-white/80">
