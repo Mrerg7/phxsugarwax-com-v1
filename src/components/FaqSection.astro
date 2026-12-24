@@ -1,0 +1,40 @@
+---
+const faqs = [
+  {
+    q: 'What is included in the acquisition of phxsugarwax.com?',
+    a: 'Only the domain registration phxsugarwax.com is for sale. No operating sugaring studio, client list, booking system, or trademark registration is included.',
+  },
+  {
+    q: 'How is phxsugarwax.com priced and sold?',
+    a: 'phxsugarwax.com is offered on an offer-only basis — serious offers considered. Email your proposed offer (USD) and intended use directly to sales@desertrich.com.',
+  },
+  {
+    q: 'How does the domain transfer and escrow process work?',
+    a: 'Once buyer and seller agree on terms by email, closing completes via transfer through an escrow provider chosen by buyer and seller. Funds remain protected until the domain transfers into your registrar account.',
+  },
+  {
+    q: 'Why is phxsugarwax.com valuable for a Phoenix beauty brand?',
+    a: 'It combines Phoenix’s universally recognized three-letter city code (PHX) with exact-match service keywords ("sugar wax") on the .com extension — giving a studio, mobile aesthetician, training academy, or product line instant local clarity and a hub for its site, leads, customer accounts, internal tools, and AI assistant.',
+  },
+];
+---
+
+<section id="faq" class="relative z-10 py-16 sm:py-24 bg-white border-t border-[#EDE4D7]">
+  <div class="max-w-4xl mx-auto px-4 sm:px-6">
+    <div class="text-center mb-12">
+      <p class="text-xs uppercase tracking-[3px] text-[#B85C38] font-bold mb-3">Questions &amp; Answers</p>
+      <h2 class="font-display text-3xl sm:text-4xl font-semibold tracking-tight text-[#2D2D2D]">
+        Domain Acquisition &amp; Brand FAQ
+      </h2>
+    </div>
+
+    <div class="space-y-4">
+      {faqs.map((item) => (
+        <div class="rounded-2xl border border-[#EDE4D7] bg-[#FDFBF8] p-6 sm:p-7">
+          <h3 class="font-display text-xl font-semibold text-[#2D2D2D] mb-2">{item.q}</h3>
+          <p class="text-sm sm:text-base text-[#5A5A5A] leading-relaxed">{item.a}</p>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>

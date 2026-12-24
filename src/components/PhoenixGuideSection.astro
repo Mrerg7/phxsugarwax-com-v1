@@ -1,0 +1,125 @@
+---
+const comparisons = [
+  {
+    factor: 'Ingredients',
+    sugaring: 'Three simple natural ingredients: sugar, lemon juice, and water — water-soluble and resin-free.',
+    waxing: 'Typically uses synthetic or pine resins, oils, and added fragrances requiring oil-based removers.',
+  },
+  {
+    factor: 'Application Temperature',
+    sugaring: 'Applied at lukewarm body temperature, eliminating burn risk on sun-exposed desert skin.',
+    waxing: 'Heated to higher temperatures that can irritate sensitive or recently sun-exposed skin.',
+  },
+  {
+    factor: 'Direction of Removal',
+    sugaring: 'Removed in the natural direction of hair growth, reducing hair breakage and ingrown hairs.',
+    waxing: 'Pulled against the direction of growth, which can snap hairs below the follicle.',
+  },
+  {
+    factor: 'Skin Exfoliation',
+    sugaring: 'Binds only to dead skin cells and hair — leaving live skin intact for a gentle exfoliation.',
+    waxing: 'Adheres directly to live skin cells as well as hair, often causing prolonged redness.',
+  },
+];
+
+const metroAreas = [
+  { name: 'Central Phoenix & Arcadia', note: 'Dense boutique wellness corridors along Camelback, Indian School, and Seventh Street.' },
+  { name: 'Scottsdale & Paradise Valley', note: 'High-demand luxury spa, skincare, and natural beauty clientele year-round.' },
+  { name: 'Tempe & ASU Corridor', note: 'Active student and young-professional audience searching for gentle, clean-ingredient services.' },
+  { name: 'Chandler & Gilbert', note: 'Fast-growing East Valley family and suburban wellness studios expanding into sugaring.' },
+  { name: 'Biltmore & Uptown', note: 'Established professional clientele seeking recurring 4-to-6-week maintenance appointments.' },
+  { name: 'Glendale & West Valley', note: 'Underserved western metro neighborhoods ripe for dedicated studio or mobile sugaring brands.' },
+];
+---
+
+<section id="phoenix-guide" class="relative z-10 py-16 sm:py-24 bg-[#F8F1E9] border-t border-[#EDE4D7]">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6">
+    <div class="max-w-3xl mb-12 sm:mb-16">
+      <p class="text-xs uppercase tracking-[3px] text-[#B85C38] font-bold mb-3">
+        Phoenix Desert Skincare Guide
+      </p>
+      <h2 class="font-display text-3xl sm:text-4xl md:text-5xl font-semibold tracking-tight text-[#2D2D2D] mb-4">
+        Why Sugar Waxing Fits Phoenix’s Climate &amp; Client Demand
+      </h2>
+      <p class="text-base sm:text-lg text-[#5A5A5A] leading-relaxed">
+        In the Sonoran Desert’s low humidity and year-round pool and resort season, clients prioritize hair-removal methods that respect the skin barrier. Sugar paste works at body temperature, rinses clean with plain water, and supports recurring 4-to-6-week maintenance without harsh resins.
+      </p>
+    </div>
+
+    <!-- Sugaring vs Traditional Waxing Comparison Table -->
+    <div class="rounded-3xl border border-[#EDE4D7] bg-white overflow-hidden shadow-sm mb-14">
+      <div class="px-6 py-5 border-b border-[#EDE4D7] bg-[#FDFBF8]">
+        <h3 class="font-display text-xl sm:text-2xl font-semibold text-[#2D2D2D]">
+          Sugar Waxing vs. Traditional Hot Wax
+        </h3>
+      </div>
+      <div class="overflow-x-auto">
+        <table class="w-full text-left border-collapse">
+          <thead>
+            <tr class="border-b border-[#EDE4D7] text-xs uppercase tracking-wider text-[#4A5D4A] bg-[#F8F1E9]/60">
+              <th class="py-4 px-6 font-bold">Factor</th>
+              <th class="py-4 px-6 font-bold text-[#B85C38]">Sugar Waxing (Sugaring)</th>
+              <th class="py-4 px-6 font-bold">Traditional Strip / Hard Wax</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-[#EDE4D7] text-sm text-[#4A4A4A]">
+            {comparisons.map((row) => (
+              <tr>
+                <td class="py-4 px-6 font-semibold text-[#2D2D2D] whitespace-nowrap">{row.factor}</td>
+                <td class="py-4 px-6 leading-relaxed">{row.sugaring}</td>
+                <td class="py-4 px-6 leading-relaxed text-[#6B6B6B]">{row.waxing}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- Prep & Aftercare Education Cards -->
+    <div class="grid md:grid-cols-2 gap-6 mb-14">
+      <div class="rounded-3xl border border-[#EDE4D7] bg-white p-7 sm:p-8">
+        <div class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#4A5D4A] mb-3">
+          <i class="fa-solid fa-sparkles text-[#B85C38]"></i>
+          <span>Before an Appointment</span>
+        </div>
+        <h3 class="font-display text-2xl font-semibold text-[#2D2D2D] mb-3">Typical Client Prep</h3>
+        <ul class="space-y-2.5 text-sm text-[#5A5A5A] leading-relaxed list-disc pl-5">
+          <li>Allow hair to grow to roughly 1/8 to 1/4 inch (about 10–14 days after shaving) so paste grips cleanly.</li>
+          <li>Gently exfoliate 24–48 hours prior and arrive with clean, lotion-free, oil-free skin.</li>
+          <li>Avoid heavy sunburn or active retinoids on the target area immediately before treatment.</li>
+        </ul>
+      </div>
+
+      <div class="rounded-3xl border border-[#EDE4D7] bg-white p-7 sm:p-8">
+        <div class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#4A5D4A] mb-3">
+          <i class="fa-solid fa-sun text-[#B85C38]"></i>
+          <span>Desert Aftercare</span>
+        </div>
+        <h3 class="font-display text-2xl font-semibold text-[#2D2D2D] mb-3">Post-Sugaring Care in Phoenix</h3>
+        <ul class="space-y-2.5 text-sm text-[#5A5A5A] leading-relaxed list-disc pl-5">
+          <li>Skip saunas, hot tubs, direct midday sun, and heavy workouts for 24 hours while follicles calm.</li>
+          <li>Wear breathable loose clothing and hydrate with a light, fragrance-free desert-friendly moisturizer.</li>
+          <li>Resume gentle exfoliation 2–3 times weekly after 48 hours to keep skin smooth between 4-week visits.</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Phoenix Metro Market Footprint -->
+    <div>
+      <p class="text-xs uppercase tracking-[3px] text-[#4A5D4A] font-bold mb-3">
+        Local Commercial Reach
+      </p>
+      <h3 class="font-display text-2xl sm:text-3xl font-semibold text-[#2D2D2D] mb-6">
+        Phoenix Metro Corridors Served by the PHX Brand
+      </h3>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+        {metroAreas.map((area) => (
+          <div class="rounded-2xl border border-[#EDE4D7] bg-white p-6">
+            <h4 class="font-semibold text-base text-[#2D2D2D] mb-2">{area.name}</h4>
+            <p class="text-sm text-[#6B6B6B] leading-relaxed">{area.note}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,13 +1,15 @@
 export const SITE = {
   name: 'phxsugarwax.com',
-  title: 'phxsugarwax.com • Premium Domain for Sale | Phoenix Sugar Waxing',
+  title: 'phxsugarwax.com — Phoenix Sugar Waxing Domain For Sale',
   description:
-    'Own phxsugarwax.com — the clean, modern domain for professional sugar waxing in Phoenix. Natural, ancient hair removal with modern appeal.',
+    'Own phxsugarwax.com — the clean, memorable .com domain for professional sugar waxing and natural hair removal in Phoenix, Arizona. Domain for sale — serious offers considered.',
   url: 'https://phxsugarwax.com',
   email: 'sales@desertrich.com',
   locale: 'en_US',
   location: 'Phoenix, Arizona',
   googleSiteVerification: 'YTOvRPEubr_jBnw9HnZNLrHy1Wkg7TuiJGKpoP1fs60',
+  disclaimer:
+    'Concept showcase only: phxsugarwax.com is not an operating sugaring studio, aesthetician practice, or commercial service. Only the domain registration is for sale — transfer through an escrow provider chosen by buyer and seller. Serious offers considered.',
 } as const;
 
 export const CF_IMAGES = {
@@ -21,6 +23,4 @@ export function cfImageUrl(imageId: string, variant = 'public'): string {
 
 export const OG_IMAGE = cfImageUrl(CF_IMAGES.heroImageId);
 
-export const ACQUISITION_MAILTO = `mailto:${SITE.email}?subject=${encodeURIComponent('phxsugarwax.com Domain Acquisition Inquiry')}&body=${encodeURIComponent('Hello,\n\nI am interested in acquiring phxsugarwax.com.\n\nIntended use:\nBudget range:\n\nThank you.')}`;
-
-export const DISCLAIMER_DATE = 'July 2, 2026';
+export const ACQUISITION_MAILTO = `mailto:${SITE.email}?subject=Offer%3A%20phxsugarwax.com`;
